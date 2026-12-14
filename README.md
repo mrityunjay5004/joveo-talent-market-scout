@@ -173,7 +173,6 @@ joveo-talent-market-scout/
 └── README.md
 ```
 
-*The structure above summarizes the main project modules; verify it against the final repository before publishing.*
 
 ## Getting Started
 
@@ -324,4 +323,4 @@ GitHub: [mrityunjay5004](https://github.com/mrityunjay5004)
 
 ---
 
-*Built as an AI Enablement Fellow assessment project for Joveo.*
+
