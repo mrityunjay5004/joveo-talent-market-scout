@@ -1,7 +1,12 @@
 # Talent Market Scout Agent
-### Evidence-Backed Talent Market Intelligence | Human-in-the-Loop AI Agent
 
-An intelligent, human-in-the-loop talent market research agent built with **LangGraph, LangChain, Gemini, and Streamlit**. It transforms hiring requirements into structured market intelligence reports using real job-posting data.
+**Evidence-Backed Talent Market Intelligence | Human-in-the-Loop AI Agent**
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?logo=streamlit)](https://talent-market-scout-mt.streamlit.app/)
+
+🚀 **Live Application:** https://talent-market-scout-mt.streamlit.app/
+
+An intelligent, human-in-the-loop talent market research agent built with LangGraph, LangChain, Gemini, and Streamlit. It transforms hiring requirements into structured market intelligence reports using real job-posting data.
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/)
 [![LangGraph](https://img.shields.io/badge/Orchestration-LangGraph-green)](https://www.langchain.com/langgraph)
