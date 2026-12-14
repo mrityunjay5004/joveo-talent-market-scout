@@ -1,0 +1,565 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "The talent market for Data Analysts in Bangalore reflects moderate hiring momentum with 49 total active postings and 20 listings added in the past week. Compensation transparency remains extremely low at 8.2%, meaning salary figures should be treated as directional. Employers are heavily prioritizing core database and BI capabilities like SQL and Power BI.",
+  "insights": [
+    {
+      "category": "Demand & Volume",
+      "finding": "There is steady active recruitment with 49 total postings observed over 30 days and 20 postings in the last 7 days.",
+      "confidence": "High",
+      "posting_count": 49,
+      "supporting_posting_ids": [
+        "5969568911",
+        "5983734064",
+        "5989783492",
+        "5987239980",
+        "5972370915",
+        "5982300432",
+        "6000805227",
+        "6002220974",
+        "6001461608",
+        "5972408749",
+        "5979238099",
+        "5995666089",
+        "6000804540",
+        "5996767200",
+        "5987233012",
+        "5988869393",
+        "5996252513",
+        "5997996462",
+        "5991319463",
+        "5986177203",
+        "5970531286",
+        "5994548741",
+        "5973111570",
+        "5990723811",
+        "5987462482",
+        "5983333533",
+        "6000814523",
+        "6000805333",
+        "5975254354",
+        "5988869388",
+        "5993508417",
+        "6001429083",
+        "5967974292",
+        "5996926719",
+        "5993596793",
+        "5972595057",
+        "5970562569",
+        "5987835937",
+        "5986479610",
+        "5989786317",
+        "5993356835",
+        "5996255177",
+        "5988271203",
+        "5984919007",
+        "5985833675",
+        "5965395340",
+        "5994272064",
+        "5996267978",
+        "5999171090"
+      ],
+      "evidence_refs": [
+        "ID 5969568911 \u00b7 Eurofins GSC IT DC \u00b7 Data Analyst",
+        "ID 5983734064 \u00b7 Smiths Detection \u00b7 Data Analyst",
+        "ID 5989783492 \u00b7 India\u2019s first online school \u00b7 Data Analyst",
+        "ID 5987239980 \u00b7 ascendion \u00b7 Data Analyst",
+        "ID 5972370915 \u00b7 Gururo \u00b7 Data Analyst"
+      ]
+    },
+    {
+      "category": "Compensation",
+      "finding": "Only 4 out of 49 total postings disclosed salary details, resulting in an 8.2% disclosure rate with a median annual salary of 1525000 INR.",
+      "confidence": "Medium",
+      "posting_count": 4,
+      "supporting_posting_ids": [
+        "5987233012",
+        "5997996462",
+        "5967974292",
+        "5993596793"
+      ],
+      "evidence_refs": [
+        "ID 5987233012 \u00b7 Time Hack Consulting \u00b7 Sr. Data Analyst",
+        "ID 5997996462 \u00b7 Scripbox \u00b7 Senior Data Analyst",
+        "ID 5967974292 \u00b7 WLEN WorldJobs LLP \u00b7 Business Analyst Data Analyst JobID JC0015828",
+        "ID 5993596793 \u00b7 Acme Services Private Limited \u00b7 Data Operation Analyst"
+      ]
+    },
+    {
+      "category": "Skills",
+      "finding": "SQL is the most frequently requested technical skill, appearing in 4 postings.",
+      "confidence": "Low",
+      "posting_count": 4,
+      "supporting_posting_ids": [
+        "5983734064",
+        "6000805227",
+        "5996767200",
+        "5993596793"
+      ],
+      "evidence_refs": [
+        "ID 5983734064 \u00b7 Smiths Detection \u00b7 Data Analyst",
+        "ID 6000805227 \u00b7 Kyndryl \u00b7 Data Analyst",
+        "ID 5996767200 \u00b7 Smiths Detection \u00b7 Senior Data Analyst",
+        "ID 5993596793 \u00b7 Acme Services Private Limited \u00b7 Data Operation Analyst"
+      ]
+    },
+    {
+      "category": "Skills",
+      "finding": "Power BI is requested in 2 of 49 postings (4.1% coverage).",
+      "confidence": "Low",
+      "posting_count": 2,
+      "supporting_posting_ids": [
+        "5983734064",
+        "5996767200"
+      ],
+      "evidence_refs": [
+        "ID 5983734064 \u00b7 Smiths Detection \u00b7 Data Analyst",
+        "ID 5996767200 \u00b7 Smiths Detection \u00b7 Senior Data Analyst"
+      ]
+    },
+    {
+      "category": "Skills",
+      "finding": "Python is requested in 2 of 49 postings (4.1% coverage).",
+      "confidence": "Low",
+      "posting_count": 2,
+      "supporting_posting_ids": [
+        "6000805227",
+        "5993596793"
+      ],
+      "evidence_refs": [
+        "ID 6000805227 \u00b7 Kyndryl \u00b7 Data Analyst",
+        "ID 5993596793 \u00b7 Acme Services Private Limited \u00b7 Data Operation Analyst"
+      ]
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "observed_salary_summary": "Median INR 15,25,000 (annual), P25\u2013P75 INR 12,37,500 \u2013 INR 16,87,500 (annual) from 4 of 49 postings (8.2% disclosure) \u2014 Low-sample caveat: Based on 4 of 49 postings (8.2% disclosure); treat compensation figures as directional.",
+    "salary_band": "INR 12,00,000 - INR 17,00,000 annual",
+    "top_skills": [
+      "SQL (4/49, 8.2%)",
+      "Power BI (2/49, 4.1%)",
+      "Python (2/49, 4.1%)",
+      "Apache Spark (1/49, 2.0%)",
+      "Azure (1/49, 2.0%)",
+      "DAX (1/49, 2.0%)"
+    ],
+    "evidence_rationale": "The suggested campaign salary band aligns with the observed P25-P75 range (INR 12,37,500 to INR 16,87,500) from the 4 disclosing postings while incorporating low-sample caveats. Top skills are directly selected from matching frequency counts across the 49 active market postings."
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "There are 49 relevant postings across 43 distinct employers with a strong recent 7-day velocity of 20 postings, indicating an active market.",
+    "observed_signals": "49 relevant postings (20 in last 7d, 40.8%), 43 distinct hiring employers, 4/49 (8.2%) salary disclosure."
+  },
+  "run_notes": {
+    "original_role": "Data Analyst",
+    "original_location": "Bangalore",
+    "clarified_role": null,
+    "clarified_location": null,
+    "questions_asked": [],
+    "answers_given": null,
+    "postings_fetched_raw": 50,
+    "postings_deduplicated": 49,
+    "postings_relevant": 49,
+    "postings_excluded": 0,
+    "excluded_sample_reasons": [],
+    "postings_analysed": 49,
+    "fetch_attempts": 1,
+    "assumptions": [
+      "Intake received: role='Data Analyst', location='Bangalore'.",
+      "Ambiguity check: ambiguous=False (The role 'Data Analyst' and location 'Bangalore' are sufficiently specific to perform a targeted job API search.).",
+      "Search plan created: titles=['Data Analyst', 'Business Analyst', 'Data Analytics Specialist'], location='Bangalore' (in), max_days_old=30, target=50.",
+      "Fetch attempt #1: fetched 50 raw postings (total raw=50, unique=49, dupes removed=1, relevant=49, excluded=0).",
+      "Prepared 1 batch(es) (batch_size=200) for 49 postings.",
+      "Date windows (deduplicated relevant set): total=49, last_7d=20, last_30d=49."
+    ],
+    "confidence_thresholds": "Demand: High >=25 postings, Medium 10-24, Low <10; Compensation: High >=10 disclosed & >=25% coverage, Medium >=4 disclosed, Low <4; Skills/Market: High >=15 supporting & >=20% coverage, Medium >=6 supporting (or >=4 & >=25%), Low <6."
+  },
+  "metrics_snapshot": {
+    "total_postings": 49,
+    "recent_7d_count": 20,
+    "recent_30d_count": 49,
+    "top_employers": [
+      {
+        "company": "Eurofins GSC IT DC",
+        "count": 3,
+        "posting_ids": [
+          "5969568911",
+          "5988869393",
+          "5988869388"
+        ]
+      },
+      {
+        "company": "BlackRock",
+        "count": 2,
+        "posting_ids": [
+          "5996267978",
+          "5999171090"
+        ]
+      },
+      {
+        "company": "Euromonitor",
+        "count": 2,
+        "posting_ids": [
+          "5986177203",
+          "5993356835"
+        ]
+      },
+      {
+        "company": "Smiths Detection",
+        "count": 2,
+        "posting_ids": [
+          "5983734064",
+          "5996767200"
+        ]
+      },
+      {
+        "company": "Target",
+        "count": 2,
+        "posting_ids": [
+          "6002220974",
+          "5987462482"
+        ]
+      },
+      {
+        "company": "3M",
+        "count": 1,
+        "posting_ids": [
+          "5972595057"
+        ]
+      },
+      {
+        "company": "7-Eleven Global Solution Center \u2013 India",
+        "count": 1,
+        "posting_ids": [
+          "5994548741"
+        ]
+      },
+      {
+        "company": "Acme Services Private Limited",
+        "count": 1,
+        "posting_ids": [
+          "5993596793"
+        ]
+      },
+      {
+        "company": "Aditi Tech Consulting Private Limited",
+        "count": 1,
+        "posting_ids": [
+          "5972408749"
+        ]
+      },
+      {
+        "company": "Cisco",
+        "count": 1,
+        "posting_ids": [
+          "6001461608"
+        ]
+      }
+    ],
+    "salary": {
+      "currency": "INR",
+      "period": "annual",
+      "disclosed_count": 4,
+      "predicted_count": 0,
+      "disclosure_pct": 8.2,
+      "median": 1525000.0,
+      "p25": 1237500.0,
+      "p75": 1687500.0,
+      "min": 600000.0,
+      "max": 1950000.0,
+      "outlier_flags": [],
+      "low_sample_caveat": "Low-sample caveat: Based on 4 of 49 postings (8.2% disclosure); treat compensation figures as directional."
+    },
+    "top_skills": [
+      {
+        "skill": "SQL",
+        "count": 4,
+        "pct": 8.2,
+        "posting_ids": [
+          "5983734064",
+          "6000805227",
+          "5996767200",
+          "5993596793"
+        ]
+      },
+      {
+        "skill": "Power BI",
+        "count": 2,
+        "pct": 4.1,
+        "posting_ids": [
+          "5983734064",
+          "5996767200"
+        ]
+      },
+      {
+        "skill": "Python",
+        "count": 2,
+        "pct": 4.1,
+        "posting_ids": [
+          "6000805227",
+          "5993596793"
+        ]
+      },
+      {
+        "skill": "Apache Spark",
+        "count": 1,
+        "pct": 2.0,
+        "posting_ids": [
+          "6000805227"
+        ]
+      },
+      {
+        "skill": "Azure",
+        "count": 1,
+        "pct": 2.0,
+        "posting_ids": [
+          "5967974292"
+        ]
+      },
+      {
+        "skill": "DAX",
+        "count": 1,
+        "pct": 2.0,
+        "posting_ids": [
+          "5983734064"
+        ]
+      },
+      {
+        "skill": "Databricks",
+        "count": 1,
+        "pct": 2.0,
+        "posting_ids": [
+          "5972408749"
+        ]
+      },
+      {
+        "skill": "PL/SQL",
+        "count": 1,
+        "pct": 2.0,
+        "posting_ids": [
+          "6000805227"
+        ]
+      },
+      {
+        "skill": "Power Query",
+        "count": 1,
+        "pct": 2.0,
+        "posting_ids": [
+          "5983734064"
+        ]
+      },
+      {
+        "skill": "SAP",
+        "count": 1,
+        "pct": 2.0,
+        "posting_ids": [
+          "5972408749"
+        ]
+      },
+      {
+        "skill": "SAS",
+        "count": 1,
+        "pct": 2.0,
+        "posting_ids": [
+          "6000805227"
+        ]
+      },
+      {
+        "skill": "Salesforce",
+        "count": 1,
+        "pct": 2.0,
+        "posting_ids": [
+          "5996255177"
+        ]
+      }
+    ],
+    "evidence_ids": {
+      "demand": [
+        "5969568911",
+        "5983734064",
+        "5989783492",
+        "5987239980",
+        "5972370915",
+        "5982300432",
+        "6000805227",
+        "6002220974",
+        "6001461608",
+        "5972408749",
+        "5979238099",
+        "5995666089",
+        "6000804540",
+        "5996767200",
+        "5987233012",
+        "5988869393",
+        "5996252513",
+        "5997996462",
+        "5991319463",
+        "5986177203",
+        "5970531286",
+        "5994548741",
+        "5973111570",
+        "5990723811",
+        "5987462482",
+        "5983333533",
+        "6000814523",
+        "6000805333",
+        "5975254354",
+        "5988869388",
+        "5993508417",
+        "6001429083",
+        "5967974292",
+        "5996926719",
+        "5993596793",
+        "5972595057",
+        "5970562569",
+        "5987835937",
+        "5986479610",
+        "5989786317",
+        "5993356835",
+        "5996255177",
+        "5988271203",
+        "5984919007",
+        "5985833675",
+        "5965395340",
+        "5994272064",
+        "5996267978",
+        "5999171090"
+      ],
+      "recent_7d": [
+        "6000805227",
+        "6002220974",
+        "6001461608",
+        "5995666089",
+        "6000804540",
+        "5996767200",
+        "5996252513",
+        "5997996462",
+        "5994548741",
+        "6000814523",
+        "6000805333",
+        "5993508417",
+        "6001429083",
+        "5996926719",
+        "5993596793",
+        "5993356835",
+        "5996255177",
+        "5994272064",
+        "5996267978",
+        "5999171090"
+      ],
+      "recent_30d": [
+        "5969568911",
+        "5983734064",
+        "5989783492",
+        "5987239980",
+        "5972370915",
+        "5982300432",
+        "6000805227",
+        "6002220974",
+        "6001461608",
+        "5972408749",
+        "5979238099",
+        "5995666089",
+        "6000804540",
+        "5996767200",
+        "5987233012",
+        "5988869393",
+        "5996252513",
+        "5997996462",
+        "5991319463",
+        "5986177203",
+        "5970531286",
+        "5994548741",
+        "5973111570",
+        "5990723811",
+        "5987462482",
+        "5983333533",
+        "6000814523",
+        "6000805333",
+        "5975254354",
+        "5988869388",
+        "5993508417",
+        "6001429083",
+        "5967974292",
+        "5996926719",
+        "5993596793",
+        "5972595057",
+        "5970562569",
+        "5987835937",
+        "5986479610",
+        "5989786317",
+        "5993356835",
+        "5996255177",
+        "5988271203",
+        "5984919007",
+        "5985833675",
+        "5965395340",
+        "5994272064",
+        "5996267978",
+        "5999171090"
+      ],
+      "compensation": [
+        "5987233012",
+        "5997996462",
+        "5967974292",
+        "5993596793"
+      ],
+      "skills": {
+        "Power BI": [
+          "5983734064",
+          "5996767200"
+        ],
+        "Power Query": [
+          "5983734064"
+        ],
+        "SQL": [
+          "5983734064",
+          "6000805227",
+          "5996767200",
+          "5993596793"
+        ],
+        "DAX": [
+          "5983734064"
+        ],
+        "Python": [
+          "6000805227",
+          "5993596793"
+        ],
+        "SAS": [
+          "6000805227"
+        ],
+        "PL/SQL": [
+          "6000805227"
+        ],
+        "Apache Spark": [
+          "6000805227"
+        ],
+        "Databricks": [
+          "5972408749"
+        ],
+        "SAP": [
+          "5972408749"
+        ],
+        "Azure": [
+          "5967974292"
+        ],
+        "Salesforce": [
+          "5996255177"
+        ]
+      }
+    },
+    "outlook_signals": {
+      "distinct_employers": 43,
+      "recent_7d_pct": 40.8,
+      "suggested_rating": "Competitive",
+      "criteria": "Classified from observed employer posting activity only (candidate supply/scarcity is not directly observed): Hard to fill: <10 relevant postings; Competitive: >=20 postings with >=3 distinct employers (or >=5 employers & >=5 recent 7d postings); Favourable: moderate employer posting volume with narrower employer spread.",
+      "observed_summary": "49 relevant postings (20 in last 7d, 40.8%), 43 distinct hiring employers, 4/49 (8.2%) salary disclosure."
+    },
+    "confidence": {
+      "demand": "High",
+      "compensation": "Medium",
+      "skills": "Low"
+    }
+  }
+}
